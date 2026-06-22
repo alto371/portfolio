@@ -1,0 +1,58 @@
+[
+  {
+    "id": "walkers",
+    "number": "01",
+    "title": "Walkers Agency",
+    "role": "Founder & CEO",
+    "desc": "A premium marketing and creative agency delivering high-impact branding, visual identity, digital presence strategies, and communication solutions for businesses across Cameroon.",
+    "tags": ["Branding", "Marketing", "Creative Direction", "Digital Strategy", "Visual Design"],
+    "color": "from-indigo-500 to-purple-600",
+    "glow": "rgba(99,102,241,0.15)",
+    "accent": "#6366f1",
+    "status": "Active",
+    "features": ["Brand identity systems", "Social media strategy", "Visual content creation", "Digital marketing"],
+    "link": ""
+  },
+  {
+    "id": "terralink",
+    "number": "02",
+    "title": "Terralink",
+    "role": "Founder & Lead Developer",
+    "desc": "Africa's trusted real estate infrastructure — a PropTech platform solving property fraud, double sales, and transaction opacity in Cameroon. Every listing is legally verified, geolocated, and historically traced before publication. No listing without verification. No payment without guarantee.",
+    "tags": ["PropTech", "Spring Boot", "React", "Flutter", "PostgreSQL", "Mobile Money"],
+    "color": "from-emerald-600 to-green-800",
+    "glow": "rgba(5,150,105,0.15)",
+    "accent": "#10b981",
+    "status": "In Development",
+    "features": ["Legal verification system", "Certified geolocation", "Trust label tiers", "Secure escrow payments"],
+    "link": ""
+  },
+  {
+    "id": "church",
+    "number": "03",
+    "title": "Church Management App",
+    "role": "Lead Developer",
+    "desc": "A comprehensive digital management system for churches and religious organizations. Simplifies administration, member management, event scheduling, and financial tracking in one unified platform.",
+    "tags": ["Spring Boot", "Java", "React", "PostgreSQL", "REST API"],
+    "color": "from-emerald-500 to-teal-600",
+    "glow": "rgba(16,185,129,0.15)",
+    "accent": "#10b981",
+    "status": "In Development",
+    "features": ["Member management", "Event scheduling", "Financial tracking", "Communication tools"],
+    "link": ""
+  },
+  {
+    "id": "aiphoto",
+    "number": "04",
+    "title": "AI Photo Processing App",
+    "role": "Developer & Designer",
+    "desc": "An AI-powered image enhancement application that transforms ordinary photos into extraordinary visuals. Uses cutting-edge machine learning models to deliver professional-quality processing.",
+    "tags": ["Python", "AI", "Machine Learning", "Image Processing", "React"],
+    "color": "from-amber-500 to-orange-600",
+    "glow": "rgba(245,158,11,0.15)",
+    "accent": "#f59e0b",
+    "status": "In Development",
+    "features": ["AI enhancement", "Background removal", "Style transfer", "Batch processing"],
+    "link": ""
+  }
+]

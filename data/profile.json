@@ -1,0 +1,21 @@
+{
+  "name": "ARROGA ERNEST EYAMBE",
+  "nickname": "Alto",
+  "location": "Yaoundé, Cameroon",
+  "email": "aeealto@gmail.com",
+  "bio": "I'm a Creative Technologist and Software Engineer based in Yaoundé, Cameroon. I bridge the gap between code and creativity — building digital products, brands, and experiences that leave a mark.",
+  "roles": [
+    "Creative Technologist",
+    "Software Engineer",
+    "Digital Creator",
+    "Entrepreneur"
+  ],
+  "education": "HND in Software Engineering (in progress)",
+  "socials": {
+    "whatsapp": "+237 621233390",
+    "instagram": "",
+    "linkedin": "",
+    "tiktok": ""
+  },
+  "photo": "/uploads/profile-photo.jpeg"
+}

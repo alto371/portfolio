@@ -1,0 +1,102 @@
+{
+  "categories": [
+    {
+      "id": "development",
+      "label": "Development",
+      "icon": "Code2",
+      "color": "from-indigo-500 to-blue-600",
+      "glow": "rgba(99,102,241,0.2)",
+      "skills": [
+        { "name": "Java", "level": 80 },
+        { "name": "Spring Boot", "level": 75 },
+        { "name": "React JS", "level": 82 },
+        { "name": "Python", "level": 70 },
+        { "name": "C++", "level": 65 },
+        { "name": "TypeScript", "level": 72 }
+      ]
+    },
+    {
+      "id": "creative-design",
+      "label": "Creative & Design",
+      "icon": "Paintbrush",
+      "color": "from-purple-500 to-pink-600",
+      "glow": "rgba(168,85,247,0.2)",
+      "skills": [
+        { "name": "Graphic Design", "level": 88 },
+        { "name": "Branding", "level": 85 },
+        { "name": "UI/UX", "level": 75 },
+        { "name": "Creative Direction", "level": 80 },
+        { "name": "Visual Communication", "level": 83 },
+        { "name": "Photography", "level": 72 },
+        { "name": "Drawing", "level": 65 }
+      ]
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing & Communication",
+      "icon": "TrendingUp",
+      "color": "from-emerald-500 to-teal-600",
+      "glow": "rgba(16,185,129,0.2)",
+      "skills": [
+        { "name": "Digital Marketing", "level": 78 },
+        { "name": "Community Management", "level": 82 },
+        { "name": "Brand Strategy", "level": 76 },
+        { "name": "Social Media", "level": 85 },
+        { "name": "Content Creation", "level": 80 },
+        { "name": "Political Communication", "level": 78 }
+      ]
+    },
+    {
+      "id": "ai-innovation",
+      "label": "AI & Innovation",
+      "icon": "Brain",
+      "color": "from-amber-500 to-orange-600",
+      "glow": "rgba(245,158,11,0.2)",
+      "skills": [
+        { "name": "AI Tools Mastery", "level": 88 },
+        { "name": "AI Workflows", "level": 84 },
+        { "name": "Prompt Engineering", "level": 82 },
+        { "name": "Image AI", "level": 80 },
+        { "name": "AI Integration", "level": 75 },
+        { "name": "Automation", "level": 70 }
+      ]
+    },
+    {
+      "id": "creative-arts",
+      "label": "Music & Creative Arts",
+      "icon": "Music",
+      "color": "from-rose-500 to-pink-600",
+      "glow": "rgba(244,63,94,0.2)",
+      "skills": [
+        { "name": "Music Compositing", "level": 70 },
+        { "name": "Singing", "level": 75 },
+        { "name": "Piano", "level": 30 },
+        { "name": "Drawing", "level": 65 }
+      ]
+    },
+    {
+      "id": "production",
+      "label": "Production & Streaming",
+      "icon": "Video",
+      "color": "from-cyan-500 to-sky-600",
+      "glow": "rgba(6,182,212,0.2)",
+      "skills": [
+        { "name": "OBS Studio", "level": 80 },
+        { "name": "VMix", "level": 72 },
+        { "name": "Photography", "level": 72 },
+        { "name": "Video Editing", "level": 65 }
+      ]
+    }
+  ],
+  "techStack": [
+    "Java", "Spring Boot", "React", "Python", "C++", "TypeScript",
+    "Next.js", "Tailwind", "Figma", "Adobe Suite", "Git", "Docker",
+    "PostgreSQL", "REST APIs", "OpenAI", "Node.js",
+    "OBS Studio", "VMix", "Canva", "Photography"
+  ],
+  "languages": [
+    { "name": "French", "level": "Native", "flag": "🇫🇷" },
+    { "name": "English", "level": "Fluent", "flag": "🇬🇧" },
+    { "name": "Spanish", "level": "Learning", "flag": "🇪🇸" }
+  ]
+}
